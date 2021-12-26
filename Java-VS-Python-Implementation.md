@@ -17,4 +17,4 @@
 | LargeConnected/100000     | 5253.69 | 12677.53 | 7            | 6.45   | TIMEOUT       | TIMEOUT  |
 
 
-![Java vs Python Load Time](Media/Java vs Python/Graph/Load Time.png)
+![Java vs Python Load Time](https://github.com/ShaharMachluf/OOP_Ex3/blob/b3f81f440e678a88a8adf6217abf63be417ee82d/Media/Java%20vs%20Python/Graph/Load%20Time.png)
