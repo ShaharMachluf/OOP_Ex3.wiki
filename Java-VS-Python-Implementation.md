@@ -1,4 +1,4 @@
-
+Tested On: macOS Monterey
 
 | Java Results - ms         | Load | Save | Is Connected | Center   | Shortest Path | TSP  |
 |---------------------------|------|------|--------------|----------|---------------|------|
