@@ -18,5 +18,8 @@
 
 
 # ![Java vs Python Load Time](https://github.com/ShaharMachluf/OOP_Ex3/blob/89f41f6b706ca9bd556680457f8705fb7287697d/Media/Java%20vs%20Python/Graph/Load%20Time.png)
+![](https://github.com/ShaharMachluf/OOP_Ex3/blob/26539d26fcadb2053390d0836f393aff494bf5c5/Media/Java%20vs%20Python/Graph/Center.png)![](https://github.com/ShaharMachluf/OOP_Ex3/blob/26539d26fcadb2053390d0836f393aff494bf5c5/Media/Java%20vs%20Python/Graph/Is%20Connected.png)
+![](https://github.com/ShaharMachluf/OOP_Ex3/blob/26539d26fcadb2053390d0836f393aff494bf5c5/Media/Java%20vs%20Python/Graph/Save%20Time.png)
+![](https://github.com/ShaharMachluf/OOP_Ex3/blob/26539d26fcadb2053390d0836f393aff494bf5c5/Media/Java%20vs%20Python/Graph/TSP.png)
 
 
