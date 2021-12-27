@@ -1,4 +1,4 @@
-Tested On: macOS Monterey
+Tested On: macOS Monterey | M1 | 16GB RAM
 
 | Java Results - ms         | Load | Save | Is Connected | Center   | Shortest Path | TSP  |
 |---------------------------|------|------|--------------|----------|---------------|------|
